@@ -1,0 +1,19 @@
+# Never commit secrets, local tooling state, build outputs, or raw audio exports
+.env
+.env.*
+.wrangler/
+node_modules/
+dist/
+output/
+cache/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Raw concert audio recordings and large media belong in object storage (e.g. R2), not git
+*.wav
+*.flac
+*.aiff
+*.mp3
+*.m4a

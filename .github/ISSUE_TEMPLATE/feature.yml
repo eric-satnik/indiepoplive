@@ -1,0 +1,16 @@
+name: Feature
+description: Something new or better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like, and why?
+      description: Leave out secrets, photos, and personal details.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: How will we know it's done?
+      description: Optional. Antigravity can propose this in the plan.
